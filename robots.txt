@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vanguardia.unepichincha.com.ec/sitemap.xml
